@@ -1,0 +1,992 @@
+[
+  {
+    "text": "¿Qué significa RRHH?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Recursos Humanos", "is_correct": true},
+      {"text": "Relaciones Humanas", "is_correct": false},
+      {"text": "Registro de Habilidades", "is_correct": false},
+      {"text": "Responsabilidad Humanitaria", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Cuál es el principal objetivo de la gestión de Recursos Humanos?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Maximizar el capital humano de la organización", "is_correct": true},
+      {"text": "Reducir costos laborales", "is_correct": false},
+      {"text": "Controlar a los empleados", "is_correct": false},
+      {"text": "Aumentar la burocracia", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el onboarding?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Proceso de integración de nuevos empleados", "is_correct": true},
+      {"text": "Proceso de despido", "is_correct": false},
+      {"text": "Evaluación de desempeño", "is_correct": false},
+      {"text": "Capacitación anual", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué significa KPI en recursos humanos?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Key Performance Indicator (Indicador Clave de Desempeño)", "is_correct": true},
+      {"text": "Knowledge Process Integration", "is_correct": false},
+      {"text": "Key Personnel Information", "is_correct": false},
+      {"text": "Knowledge Performance Index", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Cuál es el propósito principal de una evaluación de desempeño?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Medir y mejorar el rendimiento de los empleados", "is_correct": true},
+      {"text": "Justificar despidos", "is_correct": false},
+      {"text": "Cumplir requisitos legales", "is_correct": false},
+      {"text": "Reducir salarios", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el employer branding?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "La imagen de la empresa como empleador", "is_correct": true},
+      {"text": "El logo de la empresa", "is_correct": false},
+      {"text": "La marca de productos", "is_correct": false},
+      {"text": "El uniforme corporativo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es un headhunter?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Cazatalentos o reclutador especializado", "is_correct": true},
+      {"text": "Jefe de departamento", "is_correct": false},
+      {"text": "Auditor de personal", "is_correct": false},
+      {"text": "Director de RRHH", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la rotación de personal (turnover)?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "La frecuencia con que los empleados entran y salen de la organización", "is_correct": true},
+      {"text": "Cambio de horarios de trabajo", "is_correct": false},
+      {"text": "Rotación de puestos", "is_correct": false},
+      {"text": "Cambio de oficina", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el salario emocional?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Beneficios no monetarios que ofrece una empresa", "is_correct": true},
+      {"text": "Bonos por desempeño", "is_correct": false},
+      {"text": "Aumento salarial anual", "is_correct": false},
+      {"text": "Pago en especie", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el clima laboral?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "El ambiente de trabajo percibido por los empleados", "is_correct": true},
+      {"text": "La temperatura de la oficina", "is_correct": false},
+      {"text": "El horario de trabajo", "is_correct": false},
+      {"text": "La ubicación geográfica", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la compensación variable?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Parte del salario que depende del desempeño o resultados", "is_correct": true},
+      {"text": "Salario que cambia cada mes sin razón", "is_correct": false},
+      {"text": "Descuentos del salario", "is_correct": false},
+      {"text": "Horas extra", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el job description?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Descripción detallada de un puesto de trabajo", "is_correct": true},
+      {"text": "Contrato laboral", "is_correct": false},
+      {"text": "Evaluación de desempeño", "is_correct": false},
+      {"text": "Currículum vitae", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el downsizing?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Reducción de personal en una organización", "is_correct": true},
+      {"text": "Expansión de la empresa", "is_correct": false},
+      {"text": "Reducción de salarios", "is_correct": false},
+      {"text": "Reducción de horarios", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la capacitación continua?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Formación permanente para desarrollar habilidades", "is_correct": true},
+      {"text": "Entrenamiento inicial", "is_correct": false},
+      {"text": "Educación universitaria", "is_correct": false},
+      {"text": "Reuniones semanales", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el benchmarking en RRHH?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Comparación de prácticas con otras organizaciones", "is_correct": true},
+      {"text": "Evaluación de desempeño individual", "is_correct": false},
+      {"text": "Sistema de bonificaciones", "is_correct": false},
+      {"text": "Proceso de reclutamiento", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la cultura organizacional?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Conjunto de valores, creencias y comportamientos compartidos", "is_correct": true},
+      {"text": "Eventos culturales de la empresa", "is_correct": false},
+      {"text": "Diversidad de nacionalidades", "is_correct": false},
+      {"text": "Actividades recreativas", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el assessment center?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Método de evaluación mediante ejercicios y simulaciones", "is_correct": true},
+      {"text": "Centro de capacitación", "is_correct": false},
+      {"text": "Oficina de RRHH", "is_correct": false},
+      {"text": "Sala de reuniones", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el teletrabajo?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Trabajo realizado desde ubicación remota", "is_correct": true},
+      {"text": "Trabajo nocturno", "is_correct": false},
+      {"text": "Trabajo temporal", "is_correct": false},
+      {"text": "Trabajo en equipo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la gestión por competencias?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Modelo que identifica las capacidades clave necesarias", "is_correct": true},
+      {"text": "Competencias deportivas entre empleados", "is_correct": false},
+      {"text": "Evaluación de títulos académicos", "is_correct": false},
+      {"text": "Sistema de premios", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el outplacement?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Servicio de recolocación laboral para empleados desvinculados", "is_correct": true},
+      {"text": "Cambio de oficina", "is_correct": false},
+      {"text": "Ascenso de posición", "is_correct": false},
+      {"text": "Programa de retiro", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el engagement laboral?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Compromiso y vínculo emocional del empleado con la empresa", "is_correct": true},
+      {"text": "Contrato de trabajo", "is_correct": false},
+      {"text": "Matrimonio entre empleados", "is_correct": false},
+      {"text": "Acuerdo de confidencialidad", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es un organigrama?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Representación gráfica de la estructura organizacional", "is_correct": true},
+      {"text": "Calendario de actividades", "is_correct": false},
+      {"text": "Lista de empleados", "is_correct": false},
+      {"text": "Presupuesto de RRHH", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el salario bruto?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Salario antes de descuentos e impuestos", "is_correct": true},
+      {"text": "Salario después de impuestos", "is_correct": false},
+      {"text": "Salario mínimo", "is_correct": false},
+      {"text": "Salario promedio", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la nómina?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Documento que detalla el pago a empleados", "is_correct": true},
+      {"text": "Lista de candidatos", "is_correct": false},
+      {"text": "Registro de asistencia", "is_correct": false},
+      {"text": "Contrato colectivo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el reclutamiento interno?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Cubrir vacantes con empleados actuales de la empresa", "is_correct": true},
+      {"text": "Contratar familiares", "is_correct": false},
+      {"text": "Reclutamiento confidencial", "is_correct": false},
+      {"text": "Contratación temporal", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el mobbing laboral?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Acoso psicológico en el trabajo", "is_correct": true},
+      {"text": "Trabajo en equipo", "is_correct": false},
+      {"text": "Movilidad laboral", "is_correct": false},
+      {"text": "Reuniones frecuentes", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la inducción laboral?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Proceso de familiarización del nuevo empleado con la empresa", "is_correct": true},
+      {"text": "Despido del empleado", "is_correct": false},
+      {"text": "Promoción interna", "is_correct": false},
+      {"text": "Cambio de puesto", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el plan de carrera?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Proyección del desarrollo profesional dentro de la organización", "is_correct": true},
+      {"text": "Carrera universitaria", "is_correct": false},
+      {"text": "Competencia deportiva", "is_correct": false},
+      {"text": "Calendario de vacaciones", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la entrevista por competencias?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Entrevista que evalúa habilidades mediante ejemplos de comportamiento pasado", "is_correct": true},
+      {"text": "Entrevista técnica", "is_correct": false},
+      {"text": "Entrevista grupal", "is_correct": false},
+      {"text": "Entrevista telefónica", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el balance vida-trabajo?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Equilibrio entre responsabilidades laborales y personales", "is_correct": true},
+      {"text": "Balance financiero", "is_correct": false},
+      {"text": "Horario flexible", "is_correct": false},
+      {"text": "Tiempo de vacaciones", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la diversidad e inclusión en RRHH?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Promover un ambiente que respete y valore las diferencias", "is_correct": true},
+      {"text": "Contratar solo personal diverso", "is_correct": false},
+      {"text": "Tener oficinas en varios países", "is_correct": false},
+      {"text": "Ofrecer múltiples beneficios", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el feedback 360 grados?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Evaluación que incluye opiniones de superiores, pares y subordinados", "is_correct": true},
+      {"text": "Evaluación anual", "is_correct": false},
+      {"text": "Reunión trimestral", "is_correct": false},
+      {"text": "Evaluación del jefe directo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el team building?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Actividades para fortalecer el trabajo en equipo", "is_correct": true},
+      {"text": "Construcción de edificios", "is_correct": false},
+      {"text": "Formación de sindicatos", "is_correct": false},
+      {"text": "Contratación masiva", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el ausentismo laboral?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Falta de asistencia del empleado al trabajo", "is_correct": true},
+      {"text": "Trabajo desde casa", "is_correct": false},
+      {"text": "Vacaciones programadas", "is_correct": false},
+      {"text": "Horas extra", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el coaching ejecutivo?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Proceso de desarrollo personalizado para líderes", "is_correct": true},
+      {"text": "Entrenamiento deportivo", "is_correct": false},
+      {"text": "Capacitación grupal", "is_correct": false},
+      {"text": "Asesoría legal", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el código de ética laboral?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Documento que establece principios y conductas esperadas", "is_correct": true},
+      {"text": "Código postal de la empresa", "is_correct": false},
+      {"text": "Número de empleado", "is_correct": false},
+      {"text": "Contraseña corporativa", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la liquidación laboral?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Pago final al terminar la relación laboral", "is_correct": true},
+      {"text": "Descuento en productos", "is_correct": false},
+      {"text": "Venta de activos", "is_correct": false},
+      {"text": "Bono anual", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el reskilling?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Capacitación para adquirir nuevas habilidades distintas", "is_correct": true},
+      {"text": "Reducción de personal", "is_correct": false},
+      {"text": "Reestructuración organizacional", "is_correct": false},
+      {"text": "Cambio de imagen corporativa", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el upskilling?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Mejora de habilidades existentes del empleado", "is_correct": true},
+      {"text": "Promoción automática", "is_correct": false},
+      {"text": "Aumento de salario", "is_correct": false},
+      {"text": "Cambio de departamento", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es un contrato indefinido?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Contrato sin fecha de finalización establecida", "is_correct": true},
+      {"text": "Contrato temporal", "is_correct": false},
+      {"text": "Contrato por proyecto", "is_correct": false},
+      {"text": "Contrato de prueba", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el estrés laboral?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Tensión física y emocional causada por el trabajo", "is_correct": true},
+      {"text": "Exceso de trabajo asignado", "is_correct": false},
+      {"text": "Problema de salud común", "is_correct": false},
+      {"text": "Conflicto con compañeros", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la prevención de riesgos laborales?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Conjunto de medidas para proteger la salud de los trabajadores", "is_correct": true},
+      {"text": "Seguro médico", "is_correct": false},
+      {"text": "Extintor de incendios", "is_correct": false},
+      {"text": "Cámaras de seguridad", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el presentismo laboral?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Estar presente en el trabajo pero con bajo rendimiento", "is_correct": true},
+      {"text": "Llegar temprano al trabajo", "is_correct": false},
+      {"text": "Asistir a todas las reuniones", "is_correct": false},
+      {"text": "Trabajar horas extra", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la retención del talento?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Estrategias para mantener a los mejores empleados", "is_correct": true},
+      {"text": "Proceso de contratación", "is_correct": false},
+      {"text": "Almacenamiento de currículums", "is_correct": false},
+      {"text": "Archivo de documentos", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el perfil de puesto?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Descripción de requisitos y características del cargo", "is_correct": true},
+      {"text": "Fotografía del empleado", "is_correct": false},
+      {"text": "Red social profesional", "is_correct": false},
+      {"text": "Evaluación de desempeño", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el periodo de prueba?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Tiempo inicial para evaluar adaptación del empleado", "is_correct": true},
+      {"text": "Examen de ingreso", "is_correct": false},
+      {"text": "Evaluación anual", "is_correct": false},
+      {"text": "Capacitación inicial", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la sucesión de liderazgo?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Plan para identificar y desarrollar futuros líderes", "is_correct": true},
+      {"text": "Cambio de gerente", "is_correct": false},
+      {"text": "Reorganización empresarial", "is_correct": false},
+      {"text": "Elección democrática", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el salario neto?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Salario después de descuentos e impuestos", "is_correct": true},
+      {"text": "Salario antes de impuestos", "is_correct": false},
+      {"text": "Salario base", "is_correct": false},
+      {"text": "Bonificación", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el trabajo híbrido?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Combinación de trabajo presencial y remoto", "is_correct": true},
+      {"text": "Trabajo a tiempo parcial", "is_correct": false},
+      {"text": "Doble empleo", "is_correct": false},
+      {"text": "Trabajo por turnos", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la política de puertas abiertas?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Práctica que permite comunicación directa con líderes", "is_correct": true},
+      {"text": "No usar cerraduras", "is_correct": false},
+      {"text": "Horario flexible de entrada", "is_correct": false},
+      {"text": "Acceso sin restricciones", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el análisis de puestos?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Estudio sistemático de tareas, responsabilidades y requisitos", "is_correct": true},
+      {"text": "Evaluación de empleados", "is_correct": false},
+      {"text": "Auditoría financiera", "is_correct": false},
+      {"text": "Reorganización de oficinas", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la gestión del cambio?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Proceso para facilitar transiciones organizacionales", "is_correct": true},
+      {"text": "Cambio de dirección", "is_correct": false},
+      {"text": "Renovación de oficinas", "is_correct": false},
+      {"text": "Cambio de logo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el liderazgo transformacional?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Estilo que inspira y motiva cambios positivos", "is_correct": true},
+      {"text": "Cambio de líderes", "is_correct": false},
+      {"text": "Capacitación de gerentes", "is_correct": false},
+      {"text": "Reorganización jerárquica", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el mentoring?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Relación de guía entre profesional experimentado y menos experimentado", "is_correct": true},
+      {"text": "Terapia psicológica", "is_correct": false},
+      {"text": "Capacitación formal", "is_correct": false},
+      {"text": "Evaluación de desempeño", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la equidad salarial?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Pago justo e igual por trabajo de igual valor", "is_correct": true},
+      {"text": "Todos ganan lo mismo", "is_correct": false},
+      {"text": "Bonos equitativos", "is_correct": false},
+      {"text": "Salario mínimo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el job shadowing?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Seguir a un profesional para aprender sobre su trabajo", "is_correct": true},
+      {"text": "Trabajo nocturno", "is_correct": false},
+      {"text": "Trabajo clandestino", "is_correct": false},
+      {"text": "Supervisión estricta", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la compensación total?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Suma de salario, beneficios y otros incentivos", "is_correct": true},
+      {"text": "Pago de horas extra", "is_correct": false},
+      {"text": "Indemnización por despido", "is_correct": false},
+      {"text": "Bono anual completo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es un sindicato?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Organización que representa intereses de trabajadores", "is_correct": true},
+      {"text": "Departamento de RRHH", "is_correct": false},
+      {"text": "Grupo de gerentes", "is_correct": false},
+      {"text": "Comité ejecutivo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el wellness corporativo?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Programas de bienestar físico y emocional para empleados", "is_correct": true},
+      {"text": "Gimnasio empresarial", "is_correct": false},
+      {"text": "Seguro de salud", "is_correct": false},
+      {"text": "Cafetería saludable", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la rotación interna?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Movimiento de empleados entre diferentes puestos dentro de la empresa", "is_correct": true},
+      {"text": "Cambio de horarios", "is_correct": false},
+      {"text": "Rotación de turnos", "is_correct": false},
+      {"text": "Despidos masivos", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la seguridad psicológica?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Ambiente donde los empleados pueden expresarse sin temor", "is_correct": true},
+      {"text": "Seguro psicológico", "is_correct": false},
+      {"text": "Terapia grupal", "is_correct": false},
+      {"text": "Políticas de privacidad", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el talento humano?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Conjunto de capacidades y habilidades de las personas", "is_correct": true},
+      {"text": "Artistas en la empresa", "is_correct": false},
+      {"text": "Empleados destacados", "is_correct": false},
+      {"text": "Personal de alto nivel", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es un despido justificado?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Terminación de contrato por incumplimiento del empleado", "is_correct": true},
+      {"text": "Despido con indemnización", "is_correct": false},
+      {"text": "Despido voluntario", "is_correct": false},
+      {"text": "Renuncia del empleado", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la matriz de talento?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Herramienta para evaluar potencial y desempeño de empleados", "is_correct": true},
+      {"text": "Lista de empleados", "is_correct": false},
+      {"text": "Organigrama actualizado", "is_correct": false},
+      {"text": "Base de datos de candidatos", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el horario flexible?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Sistema que permite al empleado elegir su horario de trabajo", "is_correct": true},
+      {"text": "Trabajo por turnos", "is_correct": false},
+      {"text": "Horario variable cada día", "is_correct": false},
+      {"text": "Trabajo sin horario", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el performance management?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Gestión continua del desempeño de los empleados", "is_correct": true},
+      {"text": "Espectáculo corporativo", "is_correct": false},
+      {"text": "Competencias deportivas", "is_correct": false},
+      {"text": "Gestión de eventos", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la brecha salarial?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Diferencia de ingresos entre grupos demográficos", "is_correct": true},
+      {"text": "Diferencia entre salario bruto y neto", "is_correct": false},
+      {"text": "Descuento salarial", "is_correct": false},
+      {"text": "Aumento no pagado", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el job rotation?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Sistema de rotación de empleados por diferentes puestos", "is_correct": true},
+      {"text": "Cambio de turno", "is_correct": false},
+      {"text": "Búsqueda de empleo", "is_correct": false},
+      {"text": "Ascenso laboral", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la entrevista estructurada?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Entrevista con preguntas predefinidas y estandarizadas", "is_correct": true},
+      {"text": "Entrevista formal", "is_correct": false},
+      {"text": "Entrevista en oficina", "is_correct": false},
+      {"text": "Entrevista larga", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el clima organizacional?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Percepción colectiva sobre el ambiente de trabajo", "is_correct": true},
+      {"text": "Temperatura de las oficinas", "is_correct": false},
+      {"text": "Condiciones meteorológicas", "is_correct": false},
+      {"text": "Decoración de la empresa", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la gestión por objetivos?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Sistema de administración basado en metas específicas", "is_correct": true},
+      {"text": "Lista de tareas diarias", "is_correct": false},
+      {"text": "Proyecto empresarial", "is_correct": false},
+      {"text": "Misión corporativa", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el agotamiento laboral o burnout?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Síndrome de estrés crónico que causa agotamiento físico y emocional", "is_correct": true},
+      {"text": "Cansancio normal", "is_correct": false},
+      {"text": "Falta de sueño", "is_correct": false},
+      {"text": "Exceso de trabajo puntual", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la entrevista de salida?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Conversación con empleado que deja la empresa", "is_correct": true},
+      {"text": "Entrevista en la puerta", "is_correct": false},
+      {"text": "Última evaluación de desempeño", "is_correct": false},
+      {"text": "Despedida informal", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el employee value proposition (EVP)?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Propuesta de valor que la empresa ofrece a sus empleados", "is_correct": true},
+      {"text": "Evaluación de empleados", "is_correct": false},
+      {"text": "Valor de mercado del personal", "is_correct": false},
+      {"text": "Propuesta comercial", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la discriminación positiva?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Medidas para favorecer grupos históricamente desfavorecidos", "is_correct": true},
+      {"text": "Discriminación justificada", "is_correct": false},
+      {"text": "Trato preferencial injusto", "is_correct": false},
+      {"text": "Evaluación positiva", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el capital humano?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Valor económico de las habilidades y conocimientos del personal", "is_correct": true},
+      {"text": "Dinero de los empleados", "is_correct": false},
+      {"text": "Presupuesto de RRHH", "is_correct": false},
+      {"text": "Inversión en capacitación", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el conflicto laboral?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Desacuerdo o tensión entre empleados o con la empresa", "is_correct": true},
+      {"text": "Guerra comercial", "is_correct": false},
+      {"text": "Competencia entre empresas", "is_correct": false},
+      {"text": "Problema legal", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la capacitación cruzada?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Entrenamiento en habilidades de otros puestos", "is_correct": true},
+      {"text": "Capacitación internacional", "is_correct": false},
+      {"text": "Entrenamiento físico", "is_correct": false},
+      {"text": "Intercambio de empleados", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la propuesta de empleo?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Oferta formal de trabajo a un candidato", "is_correct": true},
+      {"text": "Solicitud de empleo", "is_correct": false},
+      {"text": "Currículum vitae", "is_correct": false},
+      {"text": "Carta de renuncia", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el People Analytics?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Análisis de datos para tomar decisiones sobre personal", "is_correct": true},
+      {"text": "Análisis psicológico de empleados", "is_correct": false},
+      {"text": "Encuestas de satisfacción", "is_correct": false},
+      {"text": "Conteo de empleados", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el contrato temporal?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Contrato con fecha de finalización establecida", "is_correct": true},
+      {"text": "Contrato permanente", "is_correct": false},
+      {"text": "Contrato a prueba", "is_correct": false},
+      {"text": "Contrato verbal", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la gestión del desempeño?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Proceso continuo de evaluación y mejora del rendimiento", "is_correct": true},
+      {"text": "Evaluación anual única", "is_correct": false},
+      {"text": "Control de asistencia", "is_correct": false},
+      {"text": "Registro de horas trabajadas", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el reconocimiento laboral?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Acto de valorar y premiar el buen desempeño", "is_correct": true},
+      {"text": "Identificación de empleados", "is_correct": false},
+      {"text": "Certificación profesional", "is_correct": false},
+      {"text": "Firma del contrato", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la política de compensaciones?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Lineamientos que regulan salarios y beneficios", "is_correct": true},
+      {"text": "Descuentos a empleados", "is_correct": false},
+      {"text": "Indemnizaciones por accidente", "is_correct": false},
+      {"text": "Reembolso de gastos", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el liderazgo situacional?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Estilo de liderazgo que se adapta según la situación", "is_correct": true},
+      {"text": "Liderazgo temporal", "is_correct": false},
+      {"text": "Liderazgo en crisis", "is_correct": false},
+      {"text": "Liderazgo rotativo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la carta de recomendación?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Documento que avala cualidades profesionales de una persona", "is_correct": true},
+      {"text": "Sugerencia de mejora", "is_correct": false},
+      {"text": "Consejo empresarial", "is_correct": false},
+      {"text": "Lista de tareas", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el work-life balance?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Equilibrio entre vida laboral y personal", "is_correct": true},
+      {"text": "Balance financiero", "is_correct": false},
+      {"text": "Estabilidad laboral", "is_correct": false},
+      {"text": "Jornada de trabajo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la evaluación por objetivos?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Sistema que mide logro de metas establecidas", "is_correct": true},
+      {"text": "Prueba objetiva", "is_correct": false},
+      {"text": "Evaluación imparcial", "is_correct": false},
+      {"text": "Examen escrito", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la Generación Y o Millennials?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Generación nacida aproximadamente entre 1981 y 1996", "is_correct": true},
+      {"text": "Generación del año 2000", "is_correct": false},
+      {"text": "Jóvenes actuales", "is_correct": false},
+      {"text": "Generación del futuro", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el salario emocional positivo?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Beneficios intangibles que generan satisfacción y motivación", "is_correct": true},
+      {"text": "Pago con emociones", "is_correct": false},
+      {"text": "Bono por felicidad", "is_correct": false},
+      {"text": "Terapia psicológica", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la encuesta de clima laboral?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Herramienta para medir satisfacción y percepción de empleados", "is_correct": true},
+      {"text": "Encuesta de temperatura", "is_correct": false},
+      {"text": "Votación interna", "is_correct": false},
+      {"text": "Sondeo de opinión pública", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la gestión de la diversidad?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Estrategias para valorar y aprovechar diferencias entre empleados", "is_correct": true},
+      {"text": "Contratación internacional", "is_correct": false},
+      {"text": "Variedad de productos", "is_correct": false},
+      {"text": "Múltiples departamentos", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es un plan de beneficios?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Conjunto de prestaciones adicionales al salario", "is_correct": true},
+      {"text": "Plan de negocios", "is_correct": false},
+      {"text": "Programa de descuentos", "is_correct": false},
+      {"text": "Proyecto de inversión", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la cultura de innovación?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Ambiente que fomenta creatividad y nuevas ideas", "is_correct": true},
+      {"text": "Departamento de I+D", "is_correct": false},
+      {"text": "Uso de tecnología", "is_correct": false},
+      {"text": "Productos nuevos", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el employer of choice?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Empresa preferida por candidatos como lugar para trabajar", "is_correct": true},
+      {"text": "Empleador único", "is_correct": false},
+      {"text": "Jefe elegido democráticamente", "is_correct": false},
+      {"text": "Empresa multinacional", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la comunicación interna?",
+    "difficulty": "easy",
+    "answers": [
+      {"text": "Flujo de información dentro de la organización", "is_correct": true},
+      {"text": "Reuniones privadas", "is_correct": false},
+      {"text": "Mensajes personales", "is_correct": false},
+      {"text": "Correo electrónico", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el salario competitivo?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Remuneración acorde o superior al mercado laboral", "is_correct": true},
+      {"text": "Salario por competencias", "is_correct": false},
+      {"text": "Pago por competición", "is_correct": false},
+      {"text": "Bono deportivo", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es la responsabilidad social corporativa en RRHH?",
+    "difficulty": "hard",
+    "answers": [
+      {"text": "Compromiso ético con empleados y sociedad", "is_correct": true},
+      {"text": "Actividades de voluntariado", "is_correct": false},
+      {"text": "Donaciones empresariales", "is_correct": false},
+      {"text": "Cumplimiento legal", "is_correct": false}
+    ]
+  },
+  {
+    "text": "¿Qué es el empoderamiento o empowerment?",
+    "difficulty": "medium",
+    "answers": [
+      {"text": "Dar autonomía y responsabilidad a los empleados", "is_correct": true},
+      {"text": "Aumentar el poder directivo", "is_correct": false},
+      {"text": "Promoción automática", "is_correct": false},
+      {"text": "Liderazgo autoritario", "is_correct": false}
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+# ===========================================
+# TalaTrivia - Python Dependencies
+# ===========================================
+
+# Django Framework
+Django>=4.2,<5.0
+
+# Django REST Framework
+djangorestframework>=3.14,<4.0
+django-filter>=23.5
+
+# Base de datos PostgreSQL
+psycopg2-binary>=2.9.9
+
+# CORS Headers
+django-cors-headers>=4.3
+
+# Servidor WSGI para producción
+gunicorn>=21.2
+
+# Variables de entorno (opcional pero recomendado)
+python-decouple>=3.8
+
+# ===========================================
+# Development Dependencies
+# ===========================================
+
+# Testing
+pytest>=7.4
+pytest-django>=4.7
+pytest-cov>=4.1
+
+# Linting y Formatting
+flake8>=6.1
+black>=23.12
+isort>=5.13
+
+# Type hints
+mypy>=1.7
+django-stubs>=4.2
+djangorestframework-stubs>=3.14
+
+drf-spectacular
